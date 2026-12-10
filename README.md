@@ -47,3 +47,7 @@ for p in body plate coupler; do
   openscad -o motor-mount/stl/$p.stl -D "part=\"$p\"" motor-mount/hex_dflat_motor_mount.scad
 done
 ```
+
+## License
+
+GNU GPL v3, see [LICENSE](LICENSE).
